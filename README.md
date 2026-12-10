@@ -2,7 +2,7 @@
 
 IT-OOPROG21 final project: a menu-driven Java console program.
 
-**Members:** Collins P. Betonio, (partner's name)  
+**Members:** Collins Betonio, (Jmneal Ricarte)  
 **Section:** 2E
 
 ## What it does
@@ -34,8 +34,8 @@ javac *.java
 java AppointmentApp
 
 ## Contributions
-- Collins P. Betonio: Service, BasicService, PremiumService, service display
-- (Partner's name): Schedulable, booking workflow, slot validation, summary
+- Collins Betonio: Service, BasicService, PremiumService, service display
+- (Jmneal Ricarte): Schedulable, booking workflow, slot validation, summary
 
 ## Acknowledgement
 This project was developed with help from an AI assistant (Claude). We reviewed, tested and understand all of the code.
