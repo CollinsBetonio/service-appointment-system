@@ -25,11 +25,12 @@ IT-OOPROG21 final project: a menu-driven Java console program.
 - AppointmentApp: main class with the menu loop and booking workflow
 
 ## Class Diagram
-
+![Class Diagram](class-diagram.png)
 
 
 ## How to run
 javac *.java
+
 java AppointmentApp
 
 ## Contributions
